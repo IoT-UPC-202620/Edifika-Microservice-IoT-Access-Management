@@ -7,5 +7,7 @@ public enum DeviceCapability {
     OLED,
     RGB_LED,
     TEMPERATURE,
-    HUMIDITY
+    HUMIDITY,
+    SOIL_MOISTURE,
+    SPRINKLER
 }
